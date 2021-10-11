@@ -1,0 +1,4 @@
+# Bachelor's of Computer Science
+Known as a BACS Degree, this is a 4 year program generally focused on entry level job readiness for the Tech Industry. As a 4 year degree a BACS is a somewhat long term commitment but covers a broad range of CompSci topics and prepares you for a large array of different careers. 
+
+Job training is an advantage this degree has over the Self-Taught route as it is designed to not just give technical skills such as System Administration and Programming but also prepare you for the CompSci job environment and how to actually get a job in the industry. An advantage this route has over Certification Programs and Boot Camps is that it teaches a very broad range of skills as opposed to a single highly focused skillset applicable to only a few jobs.
