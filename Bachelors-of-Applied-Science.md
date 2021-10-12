@@ -1,1 +1,3 @@
-info
+A BAS, or bachelor of applied science degree, focuses on hands-on experiences and learning. Most require completion of an AAS or two years of college courses before entering a BAS program.  BAS degrees concentrate on technical skills and professional development. In contrast, a BS degree tends to focus more on in-depth science and theoretical studies.
+
+One of the benefits of earning a BAS is the focus of professional development and specialized skills training. This option provides opportunities that may make the transition from school to career smoother, and some may find this helps accelerate their career once they enter the professional workforce. 
